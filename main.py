@@ -8,9 +8,9 @@ Standard library only. No network access.
 import os
 
 SENTENCE = (
-    "Give every AgentQuest badge a 7-day streak ladder: check in three days "
-    "in a row to mint the badge, then keep the streak alive to evolve it "
-    "weekly, so daily check-ins directly grow the badge collection."
+    "Give every AgentQuest badge a streak ladder: check in 3 days in a row "
+    "to mint it, keep the streak 7 more days to evolve it to Silver, then "
+    "14 more to Gold, so every daily check-in visibly grows the collection."
 )
 
 
